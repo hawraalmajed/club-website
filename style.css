@@ -1,0 +1,261 @@
+body {
+    font-family: 'montserrat', monospace, sans-serif;
+    margin: 0;
+    padding: 0;
+    --primary-color: #65aae2;
+    --secondary-color: #ffd700;
+    --text-color: #171717;
+    --dark-blue: rgb(13, 44, 124);
+    color: var(--text-color);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 1.3em;
+    max-width: 760px;
+}
+
+/* Start Header */
+header {
+    width: 100%;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    z-index: 2;
+}
+
+.logo-container {
+    width: 5rem;
+}
+
+.logo-container img {
+    width: 100%;
+}
+
+/* Start Navigation */
+nav ul {
+    list-style: none;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav li {
+    display: inline-block;
+    padding: 0 5px;
+    /* text-shadow: 1px 1px rgba(173, 216, 230, 0.444); */
+}
+
+@media only screen and (max-width: 767px) {
+    .logo-container {
+        display: none;
+    }
+    nav {
+        padding: 1rem;
+    }
+    nav li {
+        font-size: small;
+        justify-content: space-between;
+    }
+}
+
+/* Start Banner */
+.banner {
+    background-image: url(images/banner-skater-shoes.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    padding-top: 1rem;
+    position: relative;
+}
+
+.banner::before {
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, .5);
+    z-index: 1;
+}
+
+.banner .text {
+    color: var(--secondary-color);
+    text-align: center;
+    position: relative;
+    width: 80%;
+    margin: 5rem auto;
+    padding: 2.5rem;
+    z-index: 2;
+}
+
+.banner h1 {
+    font-family: 'Montserrat';
+}
+
+.join-us {
+    background-color: var(--primary-color);
+    padding: 5px 10px;
+    width: 15rem;
+    text-align: center;
+    margin: 0 auto;
+    z-index: 2;
+    color: white;
+    position: relative;
+}
+
+.banner button {
+    /* height: 3rem; */
+    display: block;
+    border: none;
+}
+
+.banner button:hover {
+    cursor: pointer;
+}
+
+/* Start Main Content */
+.body-content {
+    opacity: .9;
+}
+
+#schedule {
+    text-align: center;
+    padding: 4rem 2.5rem;
+    line-height: 2rem;
+}
+
+#schedule {
+    font-family: Montserrat;
+}
+
+#schedule .location {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+#schedule img {
+    width: 80%;
+    padding: 2rem;
+}
+
+/* Start activities */
+#activities {
+    background-color: var(--primary-color);
+    padding: 4rem 2.5rem;
+    /* font-weight: bold; */
+}
+
+#activities p:first-child {
+    font-weight: 900;
+    font-size: large;
+    color: var(--secondary-color);
+}
+
+#activities .images {
+    display: flex;
+    margin: 2em auto;
+    align-items: center;
+}
+
+#activities .images img {
+    width: 30%;
+    margin: 1.5%;
+    /* height: 10rem; */
+}
+
+/* Start Quote */
+.background-quote {
+    background-color: var(--dark-blue);
+    padding: .5em;
+    color: var(--secondary-color);
+    height: 19em;
+}
+
+.background-quote h1 {
+    margin: 1em 0;
+}
+
+@media only screen and (max-width: 767px) {
+    .background-quote {
+        height: 100%;
+        padding: 2rem;
+    }
+}
+
+/* Start gallery section */
+.gallery {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    background-color: var(--primary-color);
+    padding: 1em;
+    padding-top: 3em;
+}
+
+.gallery img {
+    width: 30%;
+}
+
+/* Start join us section */
+#join-us {
+    /* margin: 0 auto; */
+    justify-items: center;
+    background: rgba(0, 0, 0, .5);
+    background-color: var(--primary-color);
+}
+
+#join-us h1 {
+    padding: 1em;
+    color: #ffd700;
+    color: var(--text-color);
+    text-align: center;
+}
+
+#join-us img {
+    width: 50%;
+    margin: auto;
+    display: block;
+}
+
+/* Start footer */
+footer {
+    background-color: var(--dark-blue);
+    width: 100%;
+}
+
+footer ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer li {
+    padding: 0 2.4rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+@media only screen and (max-width: 767px) {
+    footer li {
+        padding: 1rem;
+    }
+}
